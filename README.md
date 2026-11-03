@@ -1,6 +1,6 @@
 <div align="center">
 
-# Navneet
+# Navneet kumar
 
 **Software Developer · Full-stack products · AI/ML**
 
@@ -31,13 +31,6 @@ The problems I spend time on are practical: keeping a payment webhook from proce
 <a href="https://github.com/navsoul?tab=overview">
   <img width="495" src="https://streak-stats.demolab.com?user=navsoul&theme=rose-pine&hide_border=true&date_format=j%20M%5B%20Y%5D&fire=8B5CF6&ring=F97316&currStreakLabel=F97316&sideLabels=94A3B8&dates=94A3B8&stroke=1F1F2E&background=0F0F1A&currStreakNum=8B5CF6&sideNums=E2E8F0" alt="Navneet's daily GitHub contribution streak" />
 </a>
-
-📅 **Weekly**
-
-<a href="https://github.com/navsoul?tab=overview">
-  <img width="495" src="https://streak-stats.demolab.com?user=navsoul&theme=rose-pine&hide_border=true&date_format=j%20M%5B%20Y%5D&mode=weekly&fire=8B5CF6&ring=F97316&currStreakLabel=F97316&sideLabels=94A3B8&dates=94A3B8&stroke=1F1F2E&background=0F0F1A&currStreakNum=8B5CF6&sideNums=E2E8F0" alt="Navneet's weekly GitHub contribution streak" />
-</a>
-
 </div>
 
 ---
