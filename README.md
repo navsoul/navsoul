@@ -1,8 +1,8 @@
 <div align="center">
 
-# Navneet Kumar
+# Navneet
 
-**Frontend & React Native Developer · Full-stack products · AI/ML**
+**Software Developer · Full-stack products · AI/ML**
 
 New Delhi, India · B.Tech CSE (AI/ML), Sanskriti University
 
