@@ -89,7 +89,7 @@ That also means handling the integrations around the product: payments through S
 
 **React Native · Expo · TypeScript · Node.js · Stripe Connect · Square**
 
-[Website](https://www.valoravalet.com/) · [App Store](https://apps.apple.com/us/app/valora-valet/id6762289707) · [Google Play](https://play.google.com/store/apps/details?id=com.signaloninternet.valetparkinggpt)
+[Website](https://www.valoravalet.com/) · [App Store](https://apps.apple.com/us/app/valora-valet/id6790015121) · [Google Play](https://play.google.com/store/apps/details?id=com.signaloninternet.valetparkinggpt)
 
 I built and shipped a mobile app for valet teams to handle vehicle check-in, digital tickets, live retrieval requests, and payment. The product includes a platform admin dashboard, an organization-owner dashboard for locations, staff, and revenue, and the valet-facing app used on the lot.
 
